@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Taste Tales - Categories</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(to right,#ffecd2,#fcb69f);
+}
+
+.header{
+    background:#ff6b6b;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.category-buttons{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+button{
+    background:#ff6b6b;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin:5px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#e74c3c;
+}
+
+.recipe-card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.recipe-card img{
+    width:50%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+h2{
+    color:#d35400;
+}
+
+.category{
+    color:#e74c3c;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>TASTE TALES 🍽️</h1>
+    <p>Select Your Favorite Category</p>
+</div>
+
+<div class="container">
+
+    <div class="category-buttons">
+        <button onclick="filterRecipes('all')">All</button>
+        <button onclick="filterRecipes('south')">South Indian</button>
+        <button onclick="filterRecipes('north')">North Indian</button>
+        <button onclick="filterRecipes('international')">International</button>
+    </div>
+
+    <!-- South Indian -->
+        <div class="recipe-card south">
+        <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+        <h2>Dosa</h2>
+        <p class="category">Category: South Indian</p>
+        <p>Crispy dosa served with chutney and sambar.</p>
+    </div>
+
+    <div class="recipe-card south">
+        <img src="https://media.istockphoto.com/id/2231592431/photo/table-top-high-angle-view-of-one-nicely-decorated-food-plate-of-idlis-sambhar-and-red-chutney.jpg?s=1024x1024&w=is&k=20&c=aYq_hEAhXwgPseJxsod156-8_7UtjtO0SXyEoZDZ2pI=">
+        <h2>idli</h2>
+        <p class="category">Category: South Indian</p>
+        <p>soft Idlies served with chutney and sambar.</p>
+    </div>
+
+    <div class="recipe-card south">
+        <img src="https://media.istockphoto.com/id/1256520097/photo/a-plate-of-poha-a-popular-indian-breakfast-made-of-pressed-rice-mustard-seeds-curry-leaves.jpg?s=1024x1024&w=is&k=20&c=yJUM6H3kjVGd7PcWOPoWDeNAtl2HuPIEClL_E_QxB_8=">
+        <h2>Upma</h2>
+        <p class="category">Category: South Indian</p>
+        <p>Healthy semolina breakfast with vegetables.</p>
+    </div> 
+    <div class="recipe-card south">
+        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+        <h2>Chicken Dum Biryani</h2>
+        <p class="category">Category: South Indian</p>
+        <p>Served with all Spices and Raita.</p>
+    </div>
+
+    <div class="recipe-card south">
+        <img src="https://images.unsplash.com/photo-1714611626323-5ba6204453be?q=80&w=965&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+        <h2>Chicken Fry Piece Biryani</h2>
+        <p class="category">Category: South Indian</p>
+        <p>Served with all Spices and Raita.</p>
+    </div>
+
+    <div class="recipe-card south">
+        <img src="https://media.istockphoto.com/id/2206302539/photo/vegetable-chicken-fried-rice-served-on-a-white-plate-with-dipping-sauces-side-view-of.jpg?s=1024x1024&w=is&k=20&c=Ey1oV4reKvKJcAlxm09rkVR7oV20Xp1tPT-37xqMLNw=">
+        <h2>Chicken Fried Rice</h2>
+        <p class="category">Category: South Indian</p>
+        <p>Served with tasty chicken and raita.</p>
+    </div>
+         <div class="recipe-card south">
+        <img src="https://media.istockphoto.com/id/2206302539/photo/vegetable-chicken-fried-rice-served-on-a-white-plate-with-dipping-sauces-side-view-of.jpg?s=1024x1024&w=is&k=20&c=Ey1oV4reKvKJcAlxm09rkVR7oV20Xp1tPT-37xqMLNw=">
+        <h2>Egg Fried Rice</h2>
+        <p class="category">Category: South Indian</p>
+        <p>Served with tasty scrambled egg and raita.</p>
+    </div>
+
+
+    <!-- North Indian -->
+    
+      <div class="recipe-card north">
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe">
+        <h2>Paneer Butter Masala</h2>
+        <p class="category">Category: North Indian</p>
+        <p>Rich paneer curry cooked with butter and spices.</p>
+    </div>
+
+    <!-- North Indian -->
+    <div class="recipe-card north">
+        <img src="https://media.istockphoto.com/id/1170374719/photo/dal-makhani-at-dark-background.jpg?s=1024x1024&w=is&k=20&c=FVifOSqCkW0GdMqUmgddvJ6xKd4F6touOC4gVfrVT5c=">
+        <h2>Dal Makhani</h2>
+        <p class="category">Category: North Indian</p>
+        <p>Classic punjabi dish served with lentils.</p>
+    </div>
+
+    <div class="recipe-card north">
+        <img src="https://images.unsplash.com/photo-1624286487109-0d42dad998bb?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+        <h2>Kadai mushroom</h2>
+        <p class="category">Category: North Indian</p>
+        <p>Flavoured with freshly ground kadai masala.</p>
+    </div>
+
+    <div class="recipe-card north">
+        <img src="https://media.istockphoto.com/id/1432760289/photo/aloo-paratha-or-potato-stuffed-flat-bread-on-a-wooden-background-served-with-curd-and-sauce.jpg?s=1024x1024&w=is&k=20&c=ZIGUSo9IA-q2AHWc-cPBFddz8U-I46-VU-3QVrmL49I=">
+        <h2>Aloo Paratha</h2>
+        <p class="category">Category: North Indian</p>
+        <p>Stuffed wheat flatbread served with curd.</p>
+    </div>
+
+    <!-- International -->
+    <div class="recipe-card international">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+        <h2>Pizza</h2>
+        <p class="category">Category: International</p>
+        <p>Cheesy pizza topped with vegetables.</p>
+    </div>
+
+    <div class="recipe-card international">
+        <img src="https://images.unsplash.com/photo-1612927601601-6638404737ce?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+        <h2>Noodles</h2>
+        <p class="category">Category: International</p>
+        <p>Served with different vegetables.</p>
+    </div>
+
+     <div class="recipe-card international">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=999&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+        <h2>Burger</h2>
+        <p class="category">Category: International</p>
+        <p>Juicy grilled chicken with vegetables and cheese.</p>
+    </div> 
+
+    <div class="recipe-card international">
+        <img src="https://media.istockphoto.com/id/601123554/photo/french-onion-gratin-soup.jpg?s=1024x1024&w=is&k=20&c=Itn9ilLllRHp4rEnSpFbPiZcYqpgBQqRQcxytHDheLM=">
+        <h2>French Onion Soup</h2>
+        <p class="category">Category: International</p>
+        <p>Slow cooked beef and onion topped with toasted bread.</p>
+    </div>
+
+    <div class="recipe-card international">
+        <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb">
+        <h2>Pasta</h2>
+        <p class="category">Category: International</p>
+        <p>Italian pasta cooked with creamy sauce.</p>
+    </div>
+
+</div>
+
+<script>
+
+function filterRecipes(category){
+
+    let cards = document.querySelectorAll('.recipe-card');
+
+    cards.forEach(function(card){
+
+        if(category === 'all'){
+            card.style.display = 'block';
+        }
+
+        else if(card.classList.contains(category)){
+            card.style.display = 'block';
+        }
+
+        else{
+            card.style.display = 'none';
+        }
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>

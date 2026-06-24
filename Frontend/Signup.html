@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Taste Tales - Sign Up</title>
+
+```
+<style>
+    body{
+        margin:0;
+        padding:0;
+        font-family:Arial, sans-serif;
+        background:linear-gradient(to right,#ffecd2,#fcb69f);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .container{
+        width:450px;
+        background:white;
+        padding:30px;
+        border:8px solid #ff6b6b;
+        border-radius:20px;
+        box-shadow:0 0 20px rgba(0,0,0,0.3);
+        text-align:center;
+    }
+
+    h1{
+        color:#d35400;
+        font-size:30px;
+    }
+
+    h2{
+        color:#2c3e50;
+        margin-bottom:20px;
+    }
+
+    input{
+        width:90%;
+        padding:12px;
+        margin:10px 0;
+        border:2px solid #ccc;
+        border-radius:10px;
+        font-size:16px;
+    }
+
+    button{
+        background:#ff6b6b;
+        color:white;
+        border:none;
+        padding:12px 25px;
+        border-radius:10px;
+        cursor:pointer;
+        font-size:16px;
+    }
+
+    button:hover{
+        background:#e74c3c;
+    }
+
+    p{
+        margin-top:15px;
+    }
+
+    a{
+        color:#e74c3c;
+        text-decoration:none;
+        font-weight:bold;
+    }
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="container">
+
+```
+<h1>TASTE TALES</h1>
+<h2>Create Your Account 🍽️</h2>
+
+<form onsubmit="signup(event)">
+
+    <input type="text"
+           id="name"
+           placeholder="Enter Full Name"
+           required>
+
+    <input type="email"
+           id="email"
+           placeholder="Enter Email"
+           required>
+
+    <input type="password"
+           id="password"
+           placeholder="Create Password"
+           required>
+
+    <input type="password"
+           id="confirmPassword"
+           placeholder="Confirm Password"
+           required>
+
+    <button type="submit">
+        Sign Up
+    </button>
+
+</form>
+
+<p>
+    Already have an account?
+    <a href="login.html">Login</a>
+</p>
+```
+
+</div>
+
+<script>
+
+function signup(event){
+
+    event.preventDefault();
+
+    let password =
+    document.getElementById("password").value;
+
+    let confirmPassword =
+    document.getElementById("confirmPassword").value;
+
+    if(password !== confirmPassword){
+
+        alert("Passwords do not match!");
+
+        return;
+    }
+
+    alert("Account Created Successfully!");
+
+    window.location.href = "login.html";
+}
+
+</script>
+
+</body>
+</html>

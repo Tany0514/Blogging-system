@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taste Tales - Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Profile Space</h1>
+        <nav>
+            <a href="Home.html">Home</a>
+            <a href="Addpost.html">Write a Post</a>
+            <a href="Profile.html" class="active">Profile</a>
+            <a href="#" id="profile-logout-btn">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card" style="text-align: center;">
+            <img src="https://via.placeholder.com/120" alt="Profile" style="border-radius: 50%; border: 4px solid var(--primary-color); margin-bottom: 1rem;">
+            <h2 id="profile-username">Loading Creator...</h2>
+
+            <div style="background-color: #0f172a; padding: 1.5rem; border-radius: var(--border-radius); text-align: left; margin: 1.5rem 0;">
+                <p><strong>Email Address:</strong> <span id="profile-email">...</span></p>
+                <p><strong>Bio Profile:</strong> <span id="profile-bio">...</span></p>
+                <p><strong>Joined On:</strong> <span id="profile-joined">...</span></p>
+            </div>
+
+            <div style="display: flex; justify-content: space-around; margin-top: 1.5rem;">
+                <div>
+                    <h3 style="color: var(--primary-color); margin: 0;" id="local-count-num">0</h3>
+                    <small style="color: var(--text-muted)">Local Posts</small>
+                </div>
+                <div>
+                    <h3 style="color: var(--accent-color); margin: 0;">24</h3>
+                    <small style="color: var(--text-muted)">Likes</small>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="Profile.js"></script>
+</body>
+</html>

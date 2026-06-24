@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Taste Tales - Home</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(to right,#ffecd2,#fcb69f);
+}
+
+nav{
+    background:#ff6b6b;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.header{
+    text-align:center;
+    background:white;
+    margin:20px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.header h1{
+    color:#d35400;
+}
+
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+.search-box input{
+    width:50%;
+    padding:12px;
+    border:2px solid #ccc;
+    border-radius:10px;
+}
+
+.search-box button{
+    background:#ff6b6b;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.container{
+    width:50%;
+    margin:auto;
+}
+
+.recipe-card{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 15px rgba(0,0,0,0.2);
+}
+
+.recipe-card img{
+    width:70%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.recipe-card video{
+    width:90%;
+    height:300px;
+    margin-top:15px;
+    border-radius:15px;
+}
+
+.recipe-card h2{
+    color:#d35400;
+}
+
+.category{
+    color:#e74c3c;
+    font-weight:bold;
+}
+
+.like-btn{
+    background:#ff6b6b;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.like-btn:hover{
+    background:#e74c3c;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="homepage.html">Home</a>
+    <a href="categories.html">Categories</a>
+    <a href="addpost.html">Add Recipe</a>
+    <a href="profile.html">Profile</a>
+</nav>
+
+<div class="header">
+    <h1>🍽️ Welcome To Taste Tales</h1>
+    <p>Discover Delicious Recipes From Around The World</p>
+</div>
+
+<div class="search-box">
+    <input type="text" placeholder="Search Recipes...">
+    <button>Search</button>
+</div>
+
+<div class="container">
+
+    <!-- Featured Recipe 1 -->
+    <div class="recipe-card">
+
+        <img src="https://media.istockphoto.com/id/2231592431/photo/table-top-high-angle-view-of-one-nicely-decorated-food-plate-of-idlis-sambhar-and-red-chutney.jpg?s=1024x1024&w=is&k=20&c=aYq_hEAhXwgPseJxsod156-8_7UtjtO0SXyEoZDZ2pI=">
+
+        <video controls>
+            <source src="videos/idli.mp4" type="video/mp4">
+        </video>
+
+        <h2>Idli With Sambar</h2>
+        <p class="category">South Indian</p>
+        <p>Soft steamed idlies served with hot sambar and chutney.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+
+    <div class="recipe-card">
+
+        <img src="https://media.istockphoto.com/id/1256520097/photo/a-plate-of-poha-a-popular-indian-breakfast-made-of-pressed-rice-mustard-seeds-curry-leaves.jpg?s=1024x1024&w=is&k=20&c=yJUM6H3kjVGd7PcWOPoWDeNAtl2HuPIEClL_E_QxB_8=">
+
+        <video controls>
+            <source src="videos/idli.mp4" type="video/mp4">
+        </video>
+
+        <h2>Upma</h2>
+        <p class="category">South Indian</p>
+        <p>Healthy semolina breakfast with vegetables.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+        </div>
+    <!-- Featured Recipe 2 -->
+    <div class="recipe-card">
+
+        <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976">
+
+        <video controls>
+            <source src="videos/dosa.mp4" type="video/mp4">
+        </video>
+
+        <h2>Dosa</h2>
+        <p class="category">South Indian</p>
+        <p>Crispy dosa served with coconut chutney and sambar.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+
+    <div class="recipe-card">
+
+     <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+
+        <video controls>
+            <source src="videos/dosa.mp4" type="video/mp4">
+        </video>
+
+        <h2>Chicken Dum Biriyani</h2>
+        <p class="category">South Indian</p>
+        <p>Served with all Spices and Raita.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+
+    <div class="recipe-card">
+
+        <img src="https://images.unsplash.com/photo-1624286487109-0d42dad998bb?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+
+
+        <video controls>
+            <source src="videos/dosa.mp4" type="video/mp4">
+        </video>
+
+        <h2>Kadai Mashroom</h2>
+        <p class="category">North Indian</p>
+        <p>Flavoured with freshly ground kadai masala.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+
+    <div class="recipe-card">
+
+        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe">
+
+
+        <video controls>
+            <source src="videos/dosa.mp4" type="video/mp4">
+        </video>
+
+        <h2>Paneer Butter Masala</h2>
+        <p class="category">North Indian</p>
+        <p>Rich paneer curry cooked with butter and spices.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+    <!-- Featured Recipe 3 -->
+    <div class="recipe-card">
+
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591">
+
+        <video controls>
+            <source src="videos/pizza.mp4" type="video/mp4">
+        </video>
+
+        <h2>Pizza</h2>
+        <p class="category">International</p>
+        <p>Cheesy pizza loaded with vegetables and extra cheese.</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+
+
+    <div class="recipe-card">
+
+     <img src="https://media.istockphoto.com/id/601123554/photo/french-onion-gratin-soup.jpg?s=1024x1024&w=is&k=20&c=Itn9ilLllRHp4rEnSpFbPiZcYqpgBQqRQcxytHDheLM=">
+
+
+        <video controls>
+            <source src="videos/pizza.mp4" type="video/mp4">
+        </video>
+
+        <h2>French Onion Soup</h2>
+        <p class="category">International</p>
+        <p>Slow cooked beef and onion topped with toasted bread..</p>
+
+        <button class="like-btn" onclick="likeRecipe(this)">
+            ❤️ Like (0)
+        </button>
+
+    </div>
+</div>
+
+<script>
+
+function likeRecipe(button){
+
+    let likes =
+    parseInt(button.innerText.match(/\d+/)[0]);
+
+    likes++;
+
+    button.innerHTML =
+    "❤️ Like (" + likes + ")";
+}
+
+</script>
+
+</body>
+</html>

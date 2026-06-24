@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Taste Tales - Search Recipes</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family:Arial, sans-serif;
+            background:linear-gradient(to right,#ffecd2,#fcb69f);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            width:500px;
+            background:white;
+            padding:30px;
+            border:8px solid #ff6b6b;
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(0,0,0,0.3);
+            text-align:center;
+        }
+
+        h1{
+            color:#d35400;
+            margin-bottom:10px;
+        }
+
+        h2{
+            color:#2c3e50;
+            margin-bottom:25px;
+        }
+
+        input{
+            width:85%;
+            padding:12px;
+            border:2px solid #ccc;
+            border-radius:10px;
+            font-size:16px;
+            margin-bottom:15px;
+        }
+
+        button{
+            background:#ff6b6b;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#e74c3c;
+        }
+
+        #result{
+            margin-top:25px;
+            text-align:left;
+        }
+
+        .recipe{
+            background:#fff5f0;
+            padding:12px;
+            margin-top:10px;
+            border-radius:10px;
+            border-left:5px solid #ff6b6b;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>TASTE TALES</h1>
+    <h2>Search Your Favorite Recipe 🍕🍔🍰</h2>
+
+    <input
+        type="text"
+        id="searchBox"
+        placeholder="Enter recipe name...">
+
+    <br>
+
+    <button onclick="searchRecipe()">
+        Search
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script>
+
+function searchRecipe(){
+
+    let recipe =
+    document.getElementById("searchBox")
+    .value
+    .toLowerCase();
+
+    let result =
+    document.getElementById("result");
+
+    const recipes = [
+        "Pizza",
+        "Burger",
+        "Pasta",
+        "Biryani",
+        "Cake",
+        "Sandwich",
+        "Noodles",
+        "Ice Cream"
+    ];
+
+    result.innerHTML = "";
+
+    let found = false;
+
+    for(let i=0;i<recipes.length;i++){
+
+        if(recipes[i].toLowerCase().includes(recipe)){
+
+            result.innerHTML +=
+            `<div class="recipe">
+                🍽️ ${recipes[i]}
+            </div>`;
+
+            found = true;
+        }
+    }
+
+    if(!found){
+        result.innerHTML =
+        "<div class='recipe'>No recipe found!</div>";
+    }
+}
+
+</script>
+
+</body>
+</html>
